@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="02ccb2c80d7503107f44aad6447105de" label="Risk Assessment" max_length="40" name="x_cd_grc_app_risk_assessment" type="collection">
+        <element label="Name" max_length="100" name="name" type="string"/>
+        <element choice="1" label="Risk Level" max_length="40" name="risk_level" type="string">
+            <choice>
+                <element inactive_on_update="false" label="High" value="high"/>
+                <element inactive_on_update="false" label="Low" value="low"/>
+                <element inactive_on_update="false" label="Critical" value="critical"/>
+                <element inactive_on_update="false" label="Moderate" value="moderate"/>
+            </choice>
+        </element>
+        <element label="Assessment link" max_length="1024" name="assessment_link" type="url"/>
+        <element label="Description" max_length="4000" name="description" type="string"/>
+    </element>
+</database>
