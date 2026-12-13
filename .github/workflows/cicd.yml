@@ -3,7 +3,7 @@
 # Starting state: checkout plus a pre-written instance-resolution step.
 # Your task is to add the apply changes step, including its own env block
 # (each sncicd action authenticates on its own; there is no shared
-# authenticate step in the real ServiceNow/sncicd-* action family).
+# authenticate step in the real ServiceNow/sncicd-* action family)..
 name: CICD Pipeline
 
 on:
